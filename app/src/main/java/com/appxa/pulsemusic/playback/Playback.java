@@ -1,0 +1,32 @@
+package com.appxa.pulsemusic.playback;
+
+import com.appxa.pulsemusic.model.MusicModel;
+
+public interface Playback {
+
+    void onPlay(MusicModel md, boolean mediaHasChanged);
+
+    void onPause();
+
+    void onSeekTo(long position);
+
+    void onStop(boolean abandonAudioFocus);
+
+    int getActiveMediaId();
+
+    boolean isPlaying();
+
+    long getCurrentStreamingPosition();
+
+    int getPlaybackState();
+
+    void setCallback(Callback callback);
+
+    interface Callback {
+        void onPlaybackCompletion();
+
+        void onPlaybackStateChanged(int state);
+
+        void onFocusChanged(boolean resumePlayback);
+    }
+}

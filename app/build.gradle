@@ -4,13 +4,13 @@ ext.versionMajor = 1
 ext.versionMinor = 1
 ext.versionPatch = 5
 ext.minimumSdkVersion = 21
-ext.isSnapshot = true
+ext.isSnapshot = false
 
 android {
     compileSdkVersion 29
     buildToolsVersion '29.0.3'
     defaultConfig {
-        applicationId "com.hardcodecoder.pulsemusic"
+        applicationId "com.appxa.pulsemusic"
         minSdkVersion project.ext.minimumSdkVersion
         targetSdkVersion 29
         versionCode generateVersionCode()
@@ -38,15 +38,7 @@ private Integer generateVersionCode() {
 }
 
 private String generateVersionName() {
-    String versionName = "${ext.versionMajor}.${ext.versionMinor}.${ext.versionPatch}"
-    if (ext.isSnapshot) {
-        versionName += "-DEBUG"
-    }
-
-    else {
-        versionName += "-Release"
-    }
-    return versionName
+    return "${ext.versionMajor}.${ext.versionMinor}.${ext.versionPatch}"
 }
 
 dependencies {

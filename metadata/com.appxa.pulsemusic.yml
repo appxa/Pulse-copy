@@ -1,0 +1,27 @@
+Categories:
+  - Local Media Player
+  - Multimedia
+License: GPL-3.0-only
+AuthorName: APPXA
+SourceCode: https://github.com/APPXA/PulseMusic
+IssueTracker: https://github.com/APPXA/PulseMusic/issues
+Changelog: https://github.com/APPXA/PulseMusic/releases
+
+AutoName: APPXA Music
+Summary: Music player with audio + video library support
+
+RepoType: git
+Repo: https://github.com/APPXA/PulseMusic
+
+Builds:
+  - versionName: 1.1.5
+    versionCode: 210010105
+    commit: <REPLACE_WITH_COMMIT_HASH_AFTER_PUSH>
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: 1.1.5
+CurrentVersionCode: 210010105
