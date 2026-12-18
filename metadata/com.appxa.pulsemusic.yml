@@ -3,20 +3,20 @@ Categories:
   - Multimedia
 License: GPL-3.0-only
 AuthorName: APPXA
-SourceCode: https://github.com/APPXA/PulseMusic
-IssueTracker: https://github.com/APPXA/PulseMusic/issues
-Changelog: https://github.com/APPXA/PulseMusic/releases
+SourceCode: https://github.com/appxa/Pulse-copy
+IssueTracker: https://github.com/appxa/Pulse-copy/issues
+Changelog: https://github.com/appxa/Pulse-copy/releases
 
 AutoName: APPXA Music
 Summary: Music player with audio + video library support
 
 RepoType: git
-Repo: https://github.com/APPXA/PulseMusic
+Repo: https://github.com/appxa/Pulse-copy
 
 Builds:
   - versionName: 1.1.5
     versionCode: 210010105
-    commit: <REPLACE_WITH_COMMIT_HASH_AFTER_PUSH>
+    commit: 43cc49147494621d7526e2257f09c55aef9084f9
     subdir: app
     gradle:
       - yes
